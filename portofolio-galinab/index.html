@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galin Ayuriva Bumiarti | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #063b82;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-bottom: 1px solid #4778b5;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #8bcaff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 50px;
+}
+
+.profile {
+    max-width: 500px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #9dd8ff;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #d7e8ff;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 20px;
+    background: #a9d9ff;
+    color: #063b82;
+    border: 1px solid #a9d9ff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+}
+
+.terminal {
+    width: 430px;
+    background: #06285b;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #23518c;
+    box-shadow: 0 15px 40px #001b4433;
+    transform: rotate(2deg);
+}
+
+.terminal-top {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 25px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #a9d9ff;
+}
+
+.terminal p {
+    font-family: monospace;
+    margin-bottom: 13px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.command {
+    color: #ffdf73;
+    font-weight: bold;
+}
+
+.section {
+    padding: 80px 8%;
+    background: #052e67;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #0b4d99;
+    padding: 15px 25px;
+    border-radius: 8px;
+    border: 1px solid #4d82bd;
+}
+
+.contact {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact a {
+    color: #9dd8ff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #032552;
+    color: #b9d5f5;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 20px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 55px 7%;
+    }
+
+    .terminal {
+        width: 100%;
+        transform: none;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">galin.dev</div>
+    <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+
+    <div class="profile">
+
+        <!-- Ganti foto.jpg dengan foto profil kamu -->
+        <img src="galin.jpeg" alt="Foto Galin">
+
+        <div class="subtitle">Computer Science Student</div>
+
+        <h1>Galin<br>Ayuriva<br>Bumiarti</h1>
+
+        <p class="description">
+            Halo! Saya Galin Ayuriva Bumiarti.
+            Saya memiliki ketertarikan pada dunia teknologi,
+            komputer, dan pengembangan digital.
+            Saya senang mempelajari hal baru dan
+            mengembangkan kemampuan di bidang teknologi.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-outline">
+                Hubungi Saya
+            </a>
+        </div>
+
+    </div>
+
+    <div class="terminal">
+
+        <div class="terminal-top">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+
+        <p class="command">$ whoami</p>
+        <p>galin_ayuriva</p>
+
+        <p class="command">$ cat profile.txt</p>
+        <p>Computer Science Student</p>
+
+        <p class="command">$ ls keahlian/</p>
+        <p>HTML CSS Computer Basics</p>
+
+        <p class="command">$ cat status.txt</p>
+        <p>Open to learning & collaboration_</p>
+
+    </div>
+
+</section>
+
+<section class="section" id="skills">
+
+    <h2>Keahlian Saya</h2>
+
+    <div class="skills">
+        <div class="skill">HTML DASAR WEB
+        <h3>Bahasa untuk pemrograman web seperti judul, paragraf, gambar, dan tombol</h3></div>
+        <div class="skill">CSS Desain Website
+          <h3>Digunakan untuk mendesain tampilan web seperti, warna, font, dan layout</h3></div>
+          <div class="skill">Computer Basics 
+          <h3>Dasar-dasar komputer seperti perangkat keras, perangkat lunak, dan sistem operasi</h3></div>
+        <div class="skill">Networking Dasar
+          <h3>Dasar-dasar jaringan komputer seperti IP address, DNS, dan protokol jaringan</h3></div>
+        </div>
+    </div>
+
+</section>
+
+<section class="section" id="projects">
+
+    <h2>Proyek Saya</h2>
+
+    <p>
+         <div class="proyek-container">
+    <div class="proyek">
+      <h3>🌐 Website Portofolio Pribadi</h3>
+      <p>Website ini dibuat menggunakan HTML dan CSS di Visual Studio Code. Berisi profil, keahlian, proyek, dan kontak saya.</p>
+      <span>HTML • CSS</span>
+    </div>
+
+    <div class="proyek">
+      <h3>💻 Landing Page Sederhana</h3>
+      <p>Latihan membuat halaman web satu halaman dengan judul, paragraf, gambar, dan tombol yang menarik.</p>
+      <span>HTML • CSS</span>
+    </div>
+
+    <div class="proyek">
+      <h3>🖥️ Latihan Dasar Jaringan</h3>
+      <p>Praktik memahami perangkat keras, perangkat lunak, sistem operasi, dan dasar jaringan komputer seperti IP address.</p>
+      <span>Computer • Networking</span>
+    </div>
+    </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Hubungi Saya</h2>
+
+    <p>Terima kasih sudah mengunjungi portofolio saya!</p>
+
+    <p style="margin-top: 15px;">
+        Instagram:
+        <a href="https://instagram.com/bumiarti.alin" target="_blank">
+            @bumiarti.alin
+        </a>
+        <br>
+        <a href="mailto:galinayurivabumiarti71@gmail.com" target="_blank">
+            Email: galinayurivabumiarti71@gmail.com
+        </a>
+    </p>
+
+</section>
+
+<footer>
+    © 2026 Galin Ayuriva Bumiarti. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+</p>
+</body>
+</html>
